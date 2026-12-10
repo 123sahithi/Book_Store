@@ -19,3 +19,12 @@ friendly interface.
 ![Home Page](screenshots/ss1.jpg)
 ![home page](screenshots/ss2.jpg)
 ![home page](screenshots/ss3.jpg)
+### Search
+![search](screenshots/ss4.jpg)
+### Categories
+![categories](screenshots/ss7.jpg)
+### Cart
+![cart](screenshots/ss5.jpg)
+![cart](screenshots/ss6.jpg)
+### Place order
+![placed](screenshots/ss8.jpg)
