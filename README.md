@@ -28,3 +28,30 @@ friendly interface.
 ![cart](screenshots/ss6.jpg)
 ### Place order
 ![placed](screenshots/ss8.jpg)
+
+
+## Installation
+
+1. Clone the repository:
+
+   ```
+   git clone https://github.com/123sahithi/Book_Store.git
+   ```
+
+2. Navigate to the project folder:
+
+   ```
+   cd Book_Store
+   ```
+
+3. Install the required dependencies:
+
+   ```
+   npm install
+   ```
+
+## Run the Project
+
+```
+npm run dev
+```
