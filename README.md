@@ -57,6 +57,7 @@ npm run dev
 ```
 
 ## Project structure
+```
 Book_Store/
 │
 ├── public/
@@ -83,3 +84,27 @@ Book_Store/
 ├── package.json
 ├── package-lock.json
 └── vite.config.js
+```
+### Description of Folders and Files
+
+| File / Folder | Purpose |
+|---|---|
+| `public/` | Stores public static assets |
+| `screenshots/` | Contains project screenshots |
+| `src/assets/` | Stores images used in project |
+| `App.jsx` | Main application component |
+| `App.css` | Styling for the application |
+| `access.jsx` | cart component |
+| `custom.jsx` | Custom hooks |
+| `index.css` | slide component styling |
+| `main.jsx` | Entry point of the React application |
+| `slide.jsx` | Slide-related component |
+| `typepage.jsx` | Book types component |
+| `types.jsx` | Book type page component |
+| `package.json` | Project dependencies and scripts |
+| `package-lock.json` | Locks dependency versions |
+| `vite.config.js` | Vite configuration |
+| `index.html` | Main HTML file |
+| `eslint.config.js` | ESLint configuration |
+| `.gitignore` | Files excluded from Git tracking |
+| `README.md` | Project documentation |
