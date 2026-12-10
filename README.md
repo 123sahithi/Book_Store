@@ -20,7 +20,7 @@ friendly interface.
 ![home page](screenshots/ss2.jpg)
 ![home page](screenshots/ss3.jpg)
 ### Search
-![search](screenshots/ss4.jpg)
+![search](screenshots/ss4.png)
 ### Categories
 ![categories](screenshots/ss7.jpg)
 ### Cart
