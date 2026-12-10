@@ -55,3 +55,31 @@ friendly interface.
 ```
 npm run dev
 ```
+
+## Project structure
+Book_Store/
+│
+├── public/
+│   └── vite.svg
+│
+├── screenshots/
+│
+├── src/
+│   ├── assets/
+│   ├── App.css
+│   ├── App.jsx
+│   ├── access.jsx
+│   ├── custom.jsx
+│   ├── index.css
+│   ├── main.jsx
+│   ├── slide.jsx
+│   ├── typepage.jsx
+│   └── types.jsx
+│
+├── .gitignore
+├── README.md
+├── eslint.config.js
+├── index.html
+├── package.json
+├── package-lock.json
+└── vite.config.js
