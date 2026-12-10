@@ -17,3 +17,4 @@ friendly interface.
 ## 4. Screenshots
 ### Home Page
 ![Home Page](screenshots/ss1.jpg)
+(screenshots/ss2.jpg)
