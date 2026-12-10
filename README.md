@@ -13,3 +13,7 @@ friendly interface.
 ## 3. Technologies Used
 - Frontend: HTML,CSS,JavaScript,React.js
 - Tools: VS Code
+
+## 4. Screenshots
+### Home Page
+![Home Page](screenshots/ss1.jpg)
